@@ -47,7 +47,7 @@ Most of these systems are private production repositories, so each project links
 ## Code you can read
 
 - **[sum117.dev](https://github.com/sum117/sum117.dev)** is my portfolio, with interactive figures and 16 components from three design systems.
-- **[Expanded Editor](https://github.com/sum117/vencord-expanded-editor)** is a full-screen writing editor for Discord. It splits long posts and keeps the unsent text when a message fails.
+- **[Expanded Editor](https://github.com/sum117/expanded-editor)** is a full-window writing editor for Serein, a native Discord client, in Rust. It splits long posts and keeps the unsent text when a message fails.
 - **[Years in Autumn launcher](https://github.com/sum117/years-in-autumn-launcher)** builds and verifies a Project Zomboid client on Windows and Linux.
 - **[Can't You See I'm Busy](https://github.com/sum117/CantYouSeeImBusy)** is a RimWorld mod in C#. It has more than 11,900 total subscriptions [on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3688506794).
 - **[Diplomacy Overview](https://github.com/sum117/bannerlord-diplomacy-overview)** draws every war, alliance and trade agreement of a Bannerlord campaign as one graph.
